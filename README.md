@@ -3,3 +3,26 @@ This project is a J1850VPW to CAN bus bridge that allows 2 way or unidirectional
 ![PCB](IMG20260827161840.jpg)
 ## J1850VPW
 For details about the J1850VPW side, check its firmware and documentation here: https://github.com/garnerm91/J1850VPW_USB
+## Pinout 
+J5 (MAIN DSUB)
+| Pin | Signal | Description |
+| --- | --- | --- |
+| **1** | GND | Ground / Chassis reference |
+| **2** | VBATT | Main battery power supply |
+| **3** | Ignition | Ignition signal / Switched power input |
+| **4** | CAN low | Controller Area Network (CAN) low-speed line |
+| **5** | CAN high | Controller Area Network (CAN) high-speed line |
+| **6** | NC | Not Connected |
+| **7** | NC | Not Connected |
+| **8** | NC | Not Connected |
+| **9** | J1850VPW | SAE J1850 Variable Pulse Width communication line |
+
+J3/J4 (programming)
+| Pin | Signal | Description |
+| --- | --- | --- |
+| **1** | 3P3V | +3.3V Power Supply |
+| **2** | SWDIO | Serial Wire Data Input/Output (SWD) |
+| **3** | NRST | Master System Reset (Active Low) |
+| **4** | SWCLK | Serial Wire Clock (SWD) |
+| **5** | GND | Ground Reference |
+| **6** | NC | Not Connected |
