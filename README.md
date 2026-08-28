@@ -26,3 +26,10 @@ J3/J4 (programming)
 | **4** | SWCLK | Serial Wire Clock (SWD) |
 | **5** | GND | Ground Reference |
 | **6** | NC | Not Connected |
+
+# Video
+[![Rev C video](https://img.youtube.com/vi/VWygxDKdDBc/0.jpg)](https://youtu.be/VWygxDKdDBc)
+
+# Support me!
+If you want to buy one from me, you can find it on my eBay account. https://www.ebay.com/usr/mattus.i8wvojtcv
+You can also support me by contributing code/project. A good way to reach me is matt@untilbroken.com 
